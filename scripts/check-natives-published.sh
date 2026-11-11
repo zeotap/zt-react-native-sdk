@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Proves the native SDK versions NATIVE_VERSIONS.json pins are PUBLISHED: that
-# com.zeotap.sdk:android-sdk:<v> resolves on Maven Central and ZeotapSDK <v> on
+# io.github.zeotap:android-sdk:<v> resolves on Maven Central and ZeotapSDK <v> on
 # CocoaPods. Exits non-zero, naming the missing one, otherwise.
 #
 # This is the most likely way to break customers. A bridge published against a
@@ -34,11 +34,11 @@ monorepo, wait for them to appear), then release this bridge."
 
 # Maven Central. The POM is the canonical per-version descriptor and the file
 # Gradle fetches first, so its presence is exactly what "resolvable" means.
-maven_url="https://repo1.maven.org/maven2/com/zeotap/sdk/android-sdk/$android_v/android-sdk-$android_v.pom"
+maven_url="https://repo1.maven.org/maven2/io/github/zeotap/android-sdk/$android_v/android-sdk-$android_v.pom"
 echo "[natives] HEAD $maven_url"
 curl -fsSL --retry 3 --retry-delay 10 --max-time 60 -o /dev/null -I "$maven_url" \
-  || broken "com.zeotap.sdk:android-sdk:$android_v is NOT on Maven Central ($maven_url)."
-echo "[natives]   ✓ com.zeotap.sdk:android-sdk:$android_v"
+  || broken "io.github.zeotap:android-sdk:$android_v is NOT on Maven Central ($maven_url)."
+echo "[natives]   ✓ io.github.zeotap:android-sdk:$android_v"
 
 # CocoaPods. The CDN is what `pod install` reads. Specs are sharded by the first
 # three hex characters of the MD5 of the POD NAME (not the version).

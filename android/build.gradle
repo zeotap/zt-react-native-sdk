@@ -53,7 +53,7 @@ android {
   compileSdk safeExtGet("compileSdkVersion", 35)
 
   defaultConfig {
-    minSdk safeExtGet("minSdkVersion", 23) // matches com.zeotap.sdk:android-sdk
+    minSdk safeExtGet("minSdkVersion", 23) // matches io.github.zeotap:android-sdk
     targetSdk safeExtGet("targetSdkVersion", 35)
     buildConfigField "boolean", "IS_NEW_ARCHITECTURE_ENABLED", isNewArchitectureEnabled().toString()
   }
@@ -108,7 +108,7 @@ dependencies {
   // decides its own React Native version and this bridge supports a range.
   implementation "com.facebook.react:react-android"
   implementation "org.jetbrains.kotlin:kotlin-stdlib:${safeExtGet('kotlinVersion', '2.0.21')}"
-  api "com.zeotap.sdk:android-sdk:${zeotapAndroidSdkVersion}"
+  api "io.github.zeotap:android-sdk:${zeotapAndroidSdkVersion}"
 
   testImplementation "junit:junit:4.13.2"
   testImplementation "org.robolectric:robolectric:4.14.1"

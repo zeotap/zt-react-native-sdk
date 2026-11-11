@@ -1,7 +1,7 @@
 # `@zeotap/react-native-sdk`
 
 The Zeotap React Native SDK — a **thin bridge** over the native
-[Android](https://github.com/zeotap/zeotap-pulse-android) and [iOS](https://github.com/zeotap/zeotap-pulse-ios) SDKs.
+[Android](https://github.com/zeotap/zt-android-sdk) and [iOS](https://github.com/zeotap/zt-ios-sdk) SDKs.
 
 All the business logic lives in those: the payload shape, consent gating, the IAB
 TCF integration, on-device PII hashing, the durable offline queue and the retry

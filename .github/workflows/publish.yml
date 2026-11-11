@@ -10,7 +10,7 @@
 #
 # Trusted publishing, no NPM_TOKEN: on npmjs.com, @zeotap/react-native-sdk →
 # Settings → Trusted publisher → GitHub Actions, repository
-# zeotap/zeotap-pulse-rn, workflow publish.yml, no environment.
+# zeotap/zt-react-native-sdk, workflow publish.yml, no environment.
 #
 # workflow_dispatch is a DRY RUN by default: every check, then `npm pack`.
 name: Publish

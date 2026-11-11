@@ -12,11 +12,11 @@ Pod::Spec.new do |s|
   s.name         = "ZeotapReactNative"
   s.version      = package["version"]
   s.summary      = package["description"]
-  s.homepage     = "https://github.com/zeotap/zeotap-pulse-rn"
+  s.homepage     = "https://github.com/zeotap/zt-react-native-sdk"
   s.license      = { :type => "MIT", :file => "LICENSE" }
   s.authors      = "Zeotap"
   s.platforms    = { :ios => "14.0" } # matches ZeotapSDK's floor
-  s.source       = { :git => "https://github.com/zeotap/zeotap-pulse-rn.git", :tag => "v#{s.version}" }
+  s.source       = { :git => "https://github.com/zeotap/zt-react-native-sdk.git", :tag => "v#{s.version}" }
 
   # Objective-C++ bridge + Swift impl + Swift codec. Tests are excluded here and
   # attached to the test_spec below, so a consuming app never compiles them.

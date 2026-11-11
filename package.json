@@ -39,11 +39,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/zeotap/zeotap-pulse-rn.git"
+    "url": "git+https://github.com/zeotap/zt-react-native-sdk.git"
   },
-  "homepage": "https://github.com/zeotap/zeotap-pulse-rn#readme",
+  "homepage": "https://github.com/zeotap/zt-react-native-sdk#readme",
   "bugs": {
-    "url": "https://github.com/zeotap/zeotap-pulse-rn/issues"
+    "url": "https://github.com/zeotap/zt-react-native-sdk/issues"
   },
   "peerDependencies": {
     "react": "*",
